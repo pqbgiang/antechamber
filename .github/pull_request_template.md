@@ -1,0 +1,4 @@
+- [ ] A test comes with the change (a security fix starts with a failing test that shows the leak)
+- [ ] `python -m unittest discover -s tests` passes
+- [ ] No real secrets, personal data or private hostnames anywhere in the change
+- [ ] Anything that changes what may leave (profiles, the gate) is noted in `CHANGELOG.md`

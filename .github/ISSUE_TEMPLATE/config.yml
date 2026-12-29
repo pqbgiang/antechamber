@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a vulnerability (private)
+    url: https://github.com/pqbgiang/antechamber/security/advisories/new
+    about: A way past the gate, a leaking package, a ledger change that verifies, or a trace that shows too much. Please do not open a public issue for these.
